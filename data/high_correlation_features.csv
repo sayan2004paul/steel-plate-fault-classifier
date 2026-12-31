@@ -1,0 +1,8 @@
+Feature_1,Feature_2,Correlation
+X_Minimum,X_Maximum,0.9883
+Y_Minimum,Y_Maximum,1.0
+Pixels_Areas,X_Perimeter,0.9666
+Pixels_Areas,Sum_of_Luminosity,0.979
+X_Perimeter,Y_Perimeter,0.9124
+X_Perimeter,Sum_of_Luminosity,0.913
+TypeOfSteel_A300,TypeOfSteel_A400,-1.0
