@@ -26,7 +26,14 @@ The major objectives are:
 
 ## Analyse and understand the UCI Steel Plates Faults dataset.
 
-## Perform data cleaning, preprocessing, and exploratory data analysis. ## Investigate the distribution of different steel plate fault categories. ## Develop and compare multiple Machine Learning classification models. ## Evaluate model performance using suitable classification metrics, particularly macro F1-score. ## Investigate the impact of class imbalance on model performance. ## Interpret model predictions using feature-importance and explainability techniques. ## Develop a metallurgy-informed advisory layer that suggests possible causes and inspection actions. ## Build an interactive application to demonstrate the classification and advisory workflow.
+## Perform data cleaning, preprocessing, and exploratory data analysis. 
+## Investigate the distribution of different steel plate fault categories. 
+## Develop and compare multiple Machine Learning classification models. 
+## Evaluate model performance using suitable classification metrics, particularly macro F1-score.
+## Investigate the impact of class imbalance on model performance. 
+## Interpret model predictions using feature-importance and explainability techniques. 
+## Develop a metallurgy-informed advisory layer that suggests possible causes and inspection actions. 
+## Build an interactive application to demonstrate the classification and advisory workflow.
 
 ## 4. Dataset Overview
 
@@ -56,7 +63,13 @@ The proposed system will follow a structured Machine Learning workflow:
 
 ## Dataset understanding and validation.
 
-## Exploratory Data Analysis. ## Data preprocessing and feature analysis. ## Model development and comparison. ## Model evaluation and selection. ## Model interpretation and explainability. ## Metallurgy-informed advisory generation. ## Interactive application development.
+## Exploratory Data Analysis. 
+## Data preprocessing and feature analysis.
+## Model development and comparison. 
+## Model evaluation and selection.
+## Model interpretation and explainability.
+## Metallurgy-informed advisory generation.
+## Interactive application development.
 
 The classification component will predict the most likely steel plate fault category based on the input measurements.
 
